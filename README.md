@@ -5,7 +5,7 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/grigoriev/sb-ctrl/badge)](https://scorecard.dev/viewer/?uri=github.com/grigoriev/sb-ctrl)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/14805/badge)](https://www.bestpractices.dev/projects/14805)
 [![Release](https://img.shields.io/github/v/release/grigoriev/sb-ctrl)](https://github.com/grigoriev/sb-ctrl/releases)
-[![Python 3.14+](https://img.shields.io/badge/python-3.14+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.15+](https://img.shields.io/badge/python-3.15+-blue.svg)](https://www.python.org/downloads/)
 [![Checked with mypy](https://www.mypy-lang.org/static/mypy_badge.svg)](https://mypy-lang.org/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -79,7 +79,7 @@ uv run mypy sb_ctrl tests
 uv run pytest --cov --cov-report=term-missing
 ```
 
-Python 3.14+. FastAPI + uvicorn.
+Python 3.15+. FastAPI + uvicorn.
 
 ## Status
 

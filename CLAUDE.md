@@ -13,12 +13,12 @@ The design is in `SPEC.md`. The systemd deployment is in `DEPLOY.md`.
 
 ## Tech Stack
 
-- **Python**: 3.14+, package manager uv, build backend hatchling
+- **Python**: 3.15+, package manager uv, build backend hatchling
 - **Runtime**: FastAPI + uvicorn. Domain modules use the standard library only
 - **Lint and format**: ruff (line length 120)
 - **Type check**: mypy, strict mode, on `sb_ctrl` and `tests`
 - **Tests**: pytest, pytest-cov (branch coverage, `fail_under = 90`), FastAPI `TestClient`
-- **Image**: `python:3.14-slim` pinned by digest, with `lftp` and `openssh-client`
+- **Image**: `python:3.15-slim` pinned by digest, with `lftp` and `openssh-client`
 
 ## Common Commands
 
