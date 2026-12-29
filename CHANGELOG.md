@@ -9,6 +9,10 @@ Releases before 0.8.0 are listed on the
 
 ## [Unreleased]
 
+### Changed
+
+- sb-ctrl requires Python 3.15. The container image already runs on it.
+
 ### Fixed
 
 - A retry takes the permissions, lftp, file and Plex settings from the current config.
